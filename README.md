@@ -6,6 +6,8 @@ CSC337 Advanced Web Technologies, Lab Final Term Exam
 
 Muhammad Abdullah, FA23-BCS-109
 
+Live site: https://nashist-neon.vercel.app
+
 Variant 1: Event / Reservation. The API returns 409 when no seats are left.
 
 ## Structure
