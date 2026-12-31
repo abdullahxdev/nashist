@@ -1,0 +1,22 @@
+$ curl -i -H "x-correlation-id: exam-FA23-BCS-109" http://localhost:3000/api/health
+
+HTTP/1.1 200 OK
+x-correlation-id: exam-FA23-BCS-109
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+content-type: application/json
+Date: Thu, 31 Dec 2026 09:04:01 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"status":"healthy","uptime":3.993540897,"timestamp":"2026-12-31T09:04:01.010Z","dependencies":{"api":"up"}}
+
+Log lines of the Next.js app for this request (npm start)
+
+{"level":30,"time":1798707840978,"service":"web","correlationId":"exam-FA23-BCS-109","method":"GET","path":"/api/health","msg":"request received"}
+{"level":30,"time":1798707840992,"service":"web","correlationId":"exam-FA23-BCS-109","msg":"health check started"}
+{"level":30,"time":1798707841010,"service":"web","correlationId":"exam-FA23-BCS-109","status":200,"api":"up","msg":"health check finished"}
+
+Log line of the backend for the same request (npm run backend)
+
+{"service":"backend","correlationId":"exam-FA23-BCS-109","method":"GET","path":"/resources","status":200}
